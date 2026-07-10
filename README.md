@@ -1,0 +1,2 @@
+# Moral.json
+Goodnight morals 
